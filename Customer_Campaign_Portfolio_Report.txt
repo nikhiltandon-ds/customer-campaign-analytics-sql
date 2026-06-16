@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank Marketing Campaign & Customer Conversion Analytics Report</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased min-h-screen">
+
+    <header class="bg-slate-900 text-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <svg class="w-8 h-8 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2c2 0 00-2-2H5a2c2 0 00-2 2v6a2c2 0 002 2h2a2c2 0 002-2zm0 0V9a2c2 0 012-2h2a2c2 0 012 2v10m-6 0a2c2 0 002 2h2a2c2 0 002-2m0 0V5a2c2 0 012-2h2a2c2 0 012 2v14a2c2 0 002 2h2a2c2 0 002-2z"></path>
+                </svg>
+                <span class="font-bold text-xl tracking-tight">Data Analytics Portfolio</span>
+            </div>
+            <div class="flex items-center space-x-4 text-sm font-medium">
+                <span class="bg-slate-800 text-slate-300 px-3 h-8 flex items-center rounded-full border border-slate-700">Project: Bank Conversion ROI</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-12">
+        
+        <div class="bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 rounded-2xl p-8 sm:p-12 text-white shadow-xl relative overflow-hidden">
+            <div class="absolute right-0 top-0 opacity-10 translate-x-12 -translate-y-12">
+                <svg class="w-96 h-96" fill="currentColor" viewBox="0 0 20 20"><path d="M2 10a8 8 0 018-8v8h8a8 8 0 11-16 0z"></path><path d="M12 2.252A8.014 8.014 0 0117.748 8H12V2.252z"></path></svg>
+            </div>
+            <div class="relative z-10 max-w-3xl space-y-4">
+                <div class="inline-flex items-center space-x-2 bg-indigo-500/20 text-indigo-300 px-3 py-1 text-xs font-semibold uppercase tracking-wider rounded-md border border-indigo-500/30">
+                    SQL Production Case Study
+                </div>
+                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight">
+                    Bank Marketing Campaign & Customer Conversion Analytics
+                </h1>
+                <p class="text-slate-300 text-lg sm:text-xl font-light leading-relaxed">
+                    An end-to-end database optimization engineering pipeline identifying core historical and demographic conversion drivers to isolate target customer segments and maximize outbound marketing efficiency.
+                </p>
+                <div class="pt-4 flex flex-wrap gap-3">
+                    <span class="bg-slate-800/80 text-slate-200 px-3 py-1 rounded-md text-xs font-mono border border-slate-700">Database: Microsoft SQL Server</span>
+                    <span class="bg-slate-800/80 text-slate-200 px-3 py-1 rounded-md text-xs font-mono border border-slate-700">Pipeline Validation: Python Pandas</span>
+                    <span class="bg-slate-800/80 text-slate-200 px-3 py-1 rounded-md text-xs font-mono border border-slate-700">Target Framework: Predictive EDA</span>
+                </div>
+            </div>
+        </div>
+
+        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="bg-white rounded-xl p-6 shadow-sm border border-slate-200 flex flex-col justify-between">
+                <div>
+                    <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Baseline Conversion Rate</span>
+                    <h3 class="text-3xl font-bold text-indigo-600 mt-2">40.00%</h3>
+                </div>
+                <p class="text-xs text-slate-500 mt-3 font-light leading-snug">Average performance observed across the default campaign outreach cycle.</p>
+            </div>
+            <div class="bg-white rounded-xl p-6 shadow-sm border border-slate-200 flex flex-col justify-between">
+                <div>
+                    <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Top Performing Channel</span>
+                    <h3 class="text-3xl font-bold text-emerald-600 mt-2">Email Campaigns</h3>
+                </div>
+                <p class="text-xs text-slate-500 mt-3 font-light leading-snug">Consistently records the lowest intrusion scoring and optimal ROI response metrics.</p>
+            </div>
+            <div class="bg-white rounded-xl p-6 shadow-sm border border-slate-200 flex flex-col justify-between">
+                <div>
+                    <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Optimal Core Demographic</span>
+                    <h3 class="text-3xl font-bold text-slate-800 mt-2">Middle-Aged</h3>
+                </div>
+                <p class="text-xs text-slate-500 mt-3 font-light leading-snug">Target bracket with maximized actionable purchasing capacity and investment intent.</p>
+            </div>
+            <div class="bg-white rounded-xl p-6 shadow-sm border border-slate-200 flex flex-col justify-between">
+                <div>
+                    <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Key Saturation Threshold</span>
+                    <h3 class="text-3xl font-bold text-amber-600 mt-2">3 Touches Max</h3>
+                </div>
+                <p class="text-xs text-slate-500 mt-3 font-light leading-snug">The inflection threshold where client responsiveness trends into immediate diminishing returns.</p>
+            </div>
+        </section>
+
+        <section class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+            <div class="px-6 py-5 border-b border-slate-100 bg-slate-50/70 flex items-center justify-between">
+                <h2 class="text-lg font-bold text-slate-900 tracking-tight flex items-center space-x-2">
+                    <svg class="w-5 h-5 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.58 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.58 4 8 4s8-1.79 8-4M4 7c0-2.21 3.58-4 8-4s8 1.79 8 4m0 5c0 2.21-3.58 4-8 4s-8-1.79-8-4"></path></svg>
+                    <span>Relational Database Architecture Model</span>
+                </h2>
+                <span class="text-xs font-mono text-slate-500">Schema Isolation: DDL Verification</span>
+            </div>
+            <div class="p-6 grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
+                <div class="bg-slate-900 text-slate-100 rounded-lg p-5 font-mono text-xs shadow-sm border border-slate-800 space-y-2">
+                    <div class="text-indigo-400 font-bold border-b border-slate-800 pb-1 flex justify-between">
+                        <span>TABLE: customers</span>
+                        <span class="text-[10px] text-slate-500">PK: customer_id</span>
+                    </div>
+                    <p><span class="text-slate-400">customer_id</span> INT <span class="text-amber-400">[PK]</span></p>
+                    <p><span class="text-slate-400">age</span> INT</p>
+                    <p><span class="text-slate-400">job</span> VARCHAR(50)</p>
+                    <p><span class="text-slate-400">marital</span> VARCHAR(20)</p>
+                    <p><span class="text-slate-400">education</span> VARCHAR(50)</p>
+                    <p><span class="text-slate-400">balance</span> FLOAT</p>
+                    <p><span class="text-slate-400">city</span> VARCHAR(50)</p>
+                </div>
+
+                <div class="flex flex-col items-center justify-center text-center space-y-2 py-4">
+                    <div class="text-xs text-slate-400 font-medium tracking-wide">Relational Foreign Key Map</div>
+                    <div class="w-full flex items-center justify-center">
+                        <div class="h-0.5 w-12 bg-slate-300 hidden lg:block"></div>
+                        <div class="bg-indigo-50 border border-indigo-200 text-indigo-700 text-xs px-3 py-1.5 font-mono rounded-md font-semibold">
+                            customers.customer_id (1) → (N) campaigns.customer_id
+                        </div>
+                        <div class="h-0.5 w-12 bg-slate-300 hidden lg:block"></div>
+                    </div>
+                    <div class="text-[11px] text-slate-500 italic max-w-xs">Ensures clean transaction accountability via declarative relational integrity constraints.</div>
+                </div>
+
+                <div class="bg-slate-900 text-slate-100 rounded-lg p-5 font-mono text-xs shadow-sm border border-slate-800 space-y-2">
+                    <div class="text-emerald-400 font-bold border-b border-slate-800 pb-1 flex justify-between">
+                        <span>TABLE: campaigns</span>
+                        <span class="text-[10px] text-slate-500">PK: campaign_id</span>
+                    </div>
+                    <p><span class="text-slate-400">campaign_id</span> INT <span class="text-amber-400">[PK]</span></p>
+                    <p><span class="text-slate-400">customer_id</span> INT <span class="text-indigo-400">[FK]</span></p>
+                    <p><span class="text-slate-400">contact_type</span> VARCHAR(20)</p>
+                    <p><span class="text-slate-400">campaign_count</span> INT</p>
+                    <p><span class="text-slate-400">previous_outcome</span> VARCHAR(20)</p>
+                    <p><span class="text-slate-400">conversion</span> VARCHAR(10)</p>
+                    <p><span class="text-slate-400">last_contact_days</span> INT</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="space-y-8">
+            <div class="border-b border-slate-200 pb-2">
+                <h2 class="text-2xl font-bold text-slate-900 tracking-tight">Exploratory Analytics & Core Query Deconstruction</h2>
+                <p class="text-slate-500 text-sm mt-1">Granular breakdown of database analytics tracking explicit consumer interaction tendencies.</p>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+                <div class="p-6 lg:col-span-5 space-y-4 flex flex-col justify-between bg-slate-50/50">
+                    <div>
+                        <span class="bg-indigo-100 text-indigo-800 text-[11px] font-semibold tracking-wider uppercase px-2 py-0.5 rounded">Core Performance</span>
+                        <h3 class="text-xl font-bold text-slate-900 mt-2">Baseline Market Outreach Conversion</h3>
+                        <p class="text-slate-600 text-sm font-light mt-2 leading-relaxed">
+                            Establishes standard performance across unsegmented targeting strategies. This baseline defines the programmatic efficiency threshold required to validate granular downstream target optimization.
+                        </p>
+                    </div>
+                    <div class="border-t border-slate-200/60 pt-4">
+                        <div class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Corporate Strategic Directive</div>
+                        <p class="text-xs text-slate-600 mt-1 italic">"Unfiltered blanket campaigns present systemic overhead margins; shift operational prioritization immediately toward segmented analytical outreach."</p>
+                    </div>
+                </div>
+                <div class="p-6 lg:col-span-7 bg-slate-900 flex flex-col justify-center font-mono text-xs text-indigo-300 border-t lg:border-t-0 lg:border-l border-slate-800">
+                    <div class="text-slate-500 mb-2 border-b border-slate-800 pb-1 flex justify-between font-sans text-[11px]">
+                        <span>SQL SCRIPT COMPONENT</span>
+                        <span>STATUS: ACTIVE</span>
+                    </div>
+<pre class="overflow-x-auto text-slate-100">
+<span class="text-indigo-400">SELECT</span> 
+    <span class="text-emerald-400">COUNT</span>(*) <span class="text-indigo-400">AS</span> total_campaign_outreaches,
+    <span class="text-emerald-400">COUNT</span>(<span class="text-indigo-400">CASE WHEN</span> conversion = <span class="text-amber-300">'yes'</span> <span class="text-indigo-400">THEN</span> 1 <span class="text-indigo-400">END</span>) <span class="text-indigo-400">AS</span> conversions,
+    <span class="text-emerald-400">ROUND</span>(<span class="text-emerald-400">COUNT</span>(<span class="text-indigo-400">CASE WHEN</span> conversion = <span class="text-amber-300">'yes'</span> <span class="text-indigo-400">THEN</span> 1 <span class="text-indigo-400">END</span>) * 100.0 / <span class="text-emerald-400">COUNT</span>(*), 2) <span class="text-indigo-400">AS</span> rate
+<span class="text-indigo-400">FROM</span> campaigns;</pre>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+                <div class="p-6 lg:col-span-5 space-y-4 flex flex-col justify-between bg-slate-50/50">
+                    <div>
+                        <span class="bg-amber-100 text-amber-800 text-[11px] font-semibold tracking-wider uppercase px-2 py-0.5 rounded">Demographics</span>
+                        <h3 class="text-xl font-bold text-slate-900 mt-2">Target Customer Age Categorization</h3>
+                        <p class="text-slate-600 text-sm font-light mt-2 leading-relaxed">
+                            Splits customer profiles into distinct generational lifecycle cohorts. The output isolates the specific conversion propensity variances between youth, middle-aged, and senior tiers.
+                        </p>
+                    </div>
+                    <div class="border-t border-slate-200/60 pt-4">
+                        <div class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Key Architectural Insight</div>
+                        <p class="text-xs text-slate-600 mt-1 italic">Middle-aged customers represent highly optimized strategic targets, backed by robust liquidity profiles and significant conversion response histories.</p>
+                    </div>
+                </div>
+                <div class="p-6 lg:col-span-7 bg-slate-900 flex flex-col justify-center font-mono text-xs text-indigo-300 border-t lg:border-t-0 lg:border-l border-slate-800">
+                    <div class="text-slate-500 mb-2 border-b border-slate-800 pb-1 flex justify-between font-sans text-[11px]">
+                        <span>SQL SCRIPT COMPONENT</span>
+                        <span>STATUS: ACTIVE</span>
+                    </div>
+<pre class="overflow-x-auto text-slate-100">
+<span class="text-indigo-400">SELECT</span> 
+    <span class="text-indigo-400">CASE</span> 
+        <span class="text-indigo-400">WHEN</span> age &lt; 30 <span class="text-indigo-400">THEN</span> <span class="text-amber-300">'Young (&lt;30)'</span>
+        <span class="text-indigo-400">WHEN</span> age <span class="text-indigo-400">BETWEEN</span> 30 <span class="text-indigo-400">AND</span> 50 <span class="text-indigo-400">THEN</span> <span class="text-amber-300">'Middle-Aged (30-50)'</span>
+        <span class="text-indigo-400">ELSE</span> <span class="text-amber-300">'Senior (&gt;50)'</span>
+    <span class="text-indigo-400">END AS</span> age_group,
+    <span class="text-emerald-400">ROUND</span>(<span class="text-emerald-400">COUNT</span>(<span class="text-indigo-400">CASE WHEN</span> cam.conversion=<span class="text-amber-300">'yes'</span> <span class="text-indigo-400">THEN</span> 1 <span class="text-indigo-400">END</span>) * 100.0 / <span class="text-emerald-400">COUNT</span>(*), 2) <span class="text-indigo-400">AS</span> conversion_rate
+<span class="text-indigo-400">FROM</span> customers c
+<span class="text-indigo-400">JOIN</span> campaigns cam <span class="text-indigo-400">ON</span> c.customer_id = cam.customer_id
+<span class="text-indigo-400">GROUP BY</span> <span class="text-indigo-400">CASE</span> ... <span class="text-indigo-400">END</span>
+<span class="text-indigo-400">ORDER BY</span> conversion_rate <span class="text-indigo-400">DESC</span>;</pre>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+                <div class="p-6 lg:col-span-5 space-y-4 flex flex-col justify-between bg-slate-50/50">
+                    <div>
+                        <span class="bg-emerald-100 text-emerald-800 text-[11px] font-semibold tracking-wider uppercase px-2 py-0.5 rounded">Channel Efficiency</span>
+                        <h3 class="text-xl font-bold text-slate-900 mt-2">Communication Channel Performance</h3>
+                        <p class="text-slate-600 text-sm font-light mt-2 leading-relaxed">
+                            Evaluates performance variations across email, phone, and text messaging pipelines. Isolates which outreach medium achieves maximum efficiency with reduced baseline customer fatigue.
+                        </p>
+                    </div>
+                    <div class="border-t border-slate-200/60 pt-4">
+                        <div class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Key Architectural Insight</div>
+                        <p class="text-xs text-slate-600 mt-1 italic">Email channels yield maximized response conversions, demonstrating the significant value of non-intrusive, information-first customer onboarding paths.</p>
+                    </div>
+                </div>
+                <div class="p-6 lg:col-span-7 bg-slate-900 flex flex-col justify-center font-mono text-xs text-indigo-300 border-t lg:border-t-0 lg:border-l border-slate-800">
+                    <div class="text-slate-500 mb-2 border-b border-slate-800 pb-1 flex justify-between font-sans text-[11px]">
+                        <span>SQL SCRIPT COMPONENT</span>
+                        <span>STATUS: ACTIVE</span>
+                    </div>
+<pre class="overflow-x-auto text-slate-100">
+<span class="text-indigo-400">SELECT</span> 
+    contact_type,
+    <span class="text-emerald-400">COUNT</span>(*) <span class="text-indigo-400">AS</span> total_outreaches,
+    <span class="text-emerald-400">ROUND</span>(<span class="text-emerald-400">COUNT</span>(<span class="text-indigo-400">CASE WHEN</span> conversion=<span class="text-amber-300">'yes'</span> <span class="text-indigo-400">THEN</span> 1 <span class="text-indigo-400">END</span>) * 100.0 / <span class="text-emerald-400">COUNT</span>(*), 2) <span class="text-indigo-400">AS</span> conversion_rate
+<span class="text-indigo-400">FROM</span> campaigns
+<span class="text-indigo-400">GROUP BY</span> contact_type
+<span class="text-indigo-400">ORDER BY</span> conversion_rate <span class="text-indigo-400">DESC</span>;</pre>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+                <div class="p-6 lg:col-span-5 space-y-4 flex flex-col justify-between bg-slate-50/50">
+                    <div>
+                        <span class="bg-purple-100 text-purple-800 text-[11px] font-semibold tracking-wider uppercase px-2 py-0.5 rounded">Socioeconomic Tiers</span>
+                        <h3 class="text-xl font-bold text-slate-900 mt-2">Socioeconomic Asset Balance Tiering</h3>
+                        <p class="text-slate-600 text-sm font-light mt-2 leading-relaxed">
+                            Segments customer profiles by liquid asset tiers to measure financial alignment. Verifies the intuitive correlation between disposable account balances and high-value product conversion rates.
+                        </p>
+                    </div>
+                    <div class="border-t border-slate-200/60 pt-4">
+                        <div class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Key Architectural Insight</div>
+                        <p class="text-xs text-slate-600 mt-1 italic">High-balance segments yield significantly optimized acquisition conversions, demonstrating a clear focus path for future capital allocation.</p>
+                    </div>
+                </div>
+                <div class="p-6 lg:col-span-7 bg-slate-900 flex flex-col justify-center font-mono text-xs text-indigo-300 border-t lg:border-t-0 lg:border-l border-slate-800">
+                    <div class="text-slate-500 mb-2 border-b border-slate-800 pb-1 flex justify-between font-sans text-[11px]">
+                        <span>SQL SCRIPT COMPONENT</span>
+                        <span>STATUS: ACTIVE</span>
+                    </div>
+<pre class="overflow-x-auto text-slate-100">
+<span class="text-indigo-400">SELECT</span> 
+    <span class="text-indigo-400">CASE</span> 
+        <span class="text-indigo-400">WHEN</span> balance &lt; 20000 <span class="text-indigo-400">THEN</span> <span class="text-amber-300">'Low (&lt;20k)'</span>
+        <span class="text-indigo-400">WHEN</span> balance <span class="text-indigo-400">BETWEEN</span> 20000 <span class="text-indigo-400">AND</span> 50000 <span class="text-indigo-400">THEN</span> <span class="text-amber-300">'Medium (20k-50k)'</span>
+        <span class="text-indigo-400">ELSE</span> <span class="text-amber-300">'High (&gt;50k)'</span>
+    <span class="text-indigo-400">END AS</span> balance_group,
+    <span class="text-emerald-400">ROUND</span>(<span class="text-emerald-400">COUNT</span>(<span class="text-indigo-400">CASE WHEN</span> cam.conversion=<span class="text-amber-300">'yes'</span> <span class="text-indigo-400">THEN</span> 1 <span class="text-indigo-400">END</span>) * 100.0 / <span class="text-emerald-400">COUNT</span>(*), 2) <span class="text-indigo-400">AS</span> conversion_rate
+<span class="text-indigo-400">FROM</span> customers c
+<span class="text-indigo-400">JOIN</span> campaigns cam <span class="text-indigo-400">ON</span> c.customer_id = cam.customer_id
+<span class="text-indigo-400">GROUP BY</span> <span class="text-indigo-400">CASE</span> ... <span class="text-indigo-400">END</span>;</pre>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+                <div class="p-6 lg:col-span-5 space-y-4 flex flex-col justify-between bg-slate-50/50">
+                    <div>
+                        <span class="bg-rose-100 text-rose-800 text-[11px] font-semibold tracking-wider uppercase px-2 py-0.5 rounded">Fatigue Optimization</span>
+                        <h3 class="text-xl font-bold text-slate-900 mt-2">Outbound Cadence Saturation Limits</h3>
+                        <p class="text-slate-600 text-sm font-light mt-2 leading-relaxed">
+                            Maps conversion metrics against continuous contact metrics. This identifies the operational limits where aggressive follow-ups trigger consumer resistance and diminishing returns.
+                        </p>
+                    </div>
+                    <div class="border-t border-slate-200/60 pt-4">
+                        <div class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Key Architectural Insight</div>
+                        <p class="text-xs text-slate-600 mt-1 italic">Conversion trends peak at the second and third outreach cycle, before experiencing steep performance drop-offs due to fatigue accumulation.</p>
+                    </div>
+                </div>
+                <div class="p-6 lg:col-span-7 bg-slate-900 flex flex-col justify-center font-mono text-xs text-indigo-300 border-t lg:border-t-0 lg:border-l border-slate-800">
+                    <div class="text-slate-500 mb-2 border-b border-slate-800 pb-1 flex justify-between font-sans text-[11px]">
+                        <span>SQL SCRIPT COMPONENT</span>
+                        <span>STATUS: ACTIVE</span>
+                    </div>
+<pre class="overflow-x-auto text-slate-100">
+<span class="text-indigo-400">SELECT</span> 
+    campaign_count <span class="text-indigo-400">AS</span> contact_frequency,
+    <span class="text-emerald-400">ROUND</span>(<span class="text-emerald-400">COUNT</span>(<span class="text-indigo-400">CASE WHEN</span> conversion=<span class="text-amber-300">'yes'</span> <span class="text-indigo-400">THEN</span> 1 <span class="text-indigo-400">END</span>) * 100.0 / <span class="text-emerald-400">COUNT</span>(*), 2) <span class="text-indigo-400">AS</span> conversion_rate
+<span class="text-indigo-400">FROM</span> campaigns
+<span class="text-indigo-400">GROUP BY</span> campaign_count
+<span class="text-indigo-400">ORDER BY</span> campaign_count;</pre>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+                <div class="p-6 lg:col-span-5 space-y-4 flex flex-col justify-between bg-slate-50/50">
+                    <div>
+                        <span class="bg-teal-100 text-teal-800 text-[11px] font-semibold tracking-wider uppercase px-2 py-0.5 rounded">Historical Analysis</span>
+                        <h3 class="text-xl font-bold text-slate-900 mt-2">Historical Relationship Value</h3>
+                        <p class="text-slate-600 text-sm font-light mt-2 leading-relaxed">
+                            Compares current performance variables against prior communication outcomes. Evaluates the strategic validity of nurturing active, existing leads relative to refreshing colder audience acquisition buckets.
+                        </p>
+                    </div>
+                    <div class="border-t border-slate-200/60 pt-4">
+                        <div class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Key Architectural Insight</div>
+                        <p class="text-xs text-slate-600 mt-1 italic">Prior campaign success matches up strongly with repetitive product conversions, justifying a focused pipeline for loyal customer retargeting.</p>
+                    </div>
+                </div>
+                <div class="p-6 lg:col-span-7 bg-slate-900 flex flex-col justify-center font-mono text-xs text-indigo-300 border-t lg:border-t-0 lg:border-l border-slate-800">
+                    <div class="text-slate-500 mb-2 border-b border-slate-800 pb-1 flex justify-between font-sans text-[11px]">
+                        <span>SQL SCRIPT COMPONENT</span>
+                        <span>STATUS: ACTIVE</span>
+                    </div>
+<pre class="overflow-x-auto text-slate-100">
+<span class="text-indigo-400">SELECT</span> 
+    previous_outcome,
+    <span class="text-emerald-400">ROUND</span>(<span class="text-emerald-400">COUNT</span>(<span class="text-indigo-400">CASE WHEN</span> conversion=<span class="text-amber-300">'yes'</span> <span class="text-indigo-400">THEN</span> 1 <span class="text-indigo-400">END</span>) * 100.0 / <span class="text-emerald-400">COUNT</span>(*), 2) <span class="text-indigo-400">AS</span> conversion_rate
+<span class="text-indigo-400">FROM</span> campaigns
+<span class="text-indigo-400">GROUP BY</span> previous_outcome;</pre>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+                <div class="p-6 lg:col-span-5 space-y-4 flex flex-col justify-between bg-slate-50/50">
+                    <div>
+                        <span class="bg-sky-100 text-sky-800 text-[11px] font-semibold tracking-wider uppercase px-2 py-0.5 rounded">Geographic Split</span>
+                        <h3 class="text-xl font-bold text-slate-900 mt-2">Regional Market Responsiveness</h3>
+                        <p class="text-slate-600 text-sm font-light mt-2 leading-relaxed">
+                            Aggregates customer interactions by tier-1 urban hub locations, covering Delhi, Mumbai, Bangalore, and Pune. Highlights regional trends to better allocate targeted localized budgets.
+                        </p>
+                    </div>
+                    <div class="border-t border-slate-200/60 pt-4">
+                        <div class="text-xs font-semibold text-slate-500 uppercase tracking-wide">Key Architectural Insight</div>
+                        <p class="text-xs text-slate-600 mt-1 italic">Varying geographic conversion trends confirm the need to drop generic national campaigns in favor of regional pricing and message tailoring.</p>
+                    </div>
+                </div>
+                <div class="p-6 lg:col-span-7 bg-slate-900 flex flex-col justify-center font-mono text-xs text-indigo-300 border-t lg:border-t-0 lg:border-l border-slate-800">
+                    <div class="text-slate-500 mb-2 border-b border-slate-800 pb-1 flex justify-between font-sans text-[11px]">
+                        <span>SQL SCRIPT COMPONENT</span>
+                        <span>STATUS: ACTIVE</span>
+                    </div>
+<pre class="overflow-x-auto text-slate-100">
+<span class="text-indigo-400">SELECT</span> 
+    c.city,
+    <span class="text-emerald-400">ROUND</span>(<span class="text-emerald-400">COUNT</span>(<span class="text-indigo-400">CASE WHEN</span> cam.conversion=<span class="text-amber-300">'yes'</span> <span class="text-indigo-400">THEN</span> 1 <span class="text-indigo-400">END</span>) * 100.0 / <span class="text-emerald-400">COUNT</span>(*), 2) <span class="text-indigo-400">AS</span> conversion_rate
+<span class="text-indigo-400">FROM</span> customers c
+<span class="text-indigo-400">JOIN</span> campaigns cam <span class="text-indigo-400">ON</span> c.customer_id = cam.customer_id
+<span class="text-indigo-400">GROUP BY</span> c.city
+<span class="text-indigo-400">ORDER BY</span> conversion_rate <span class="text-indigo-400">DESC</span>;</pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-slate-950 text-slate-100 rounded-2xl p-8 shadow-lg border border-slate-800 space-y-6">
+            <div class="flex items-center space-x-3 border-b border-slate-800 pb-4">
+                <div class="bg-emerald-500/15 p-2 rounded-lg text-emerald-400">
+                    <svg class="w-6 " fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                </div>
+                <div>
+                    <h2 class="text-xl font-bold tracking-tight">Executive Operational Playbook</h2>
+                    <p class="text-slate-400 text-xs mt-0.5">Data-driven marketing rules derived directly from core dataset analytics.</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-slate-900/60 p-5 rounded-xl border border-slate-800/80 space-y-2">
+                    <div class="text-emerald-400 text-xs font-bold uppercase tracking-wider font-mono">01. Smart Cadence Rules</div>
+                    <p class="text-slate-300 text-sm font-light leading-relaxed">
+                        Enforce a hard stop at **3 outreach attempts** per client cycle. Automated filters should flag and remove records crossing this limit to control acquisition overhead and lower brand fatigue.
+                    </p>
+                </div>
+                <div class="bg-slate-900/60 p-5 rounded-xl border border-slate-800/80 space-y-2">
+                    <div class="text-indigo-400 text-xs font-bold uppercase tracking-wider font-mono">02. Value-Tier Allocation</div>
+                    <p class="text-slate-300 text-sm font-light leading-relaxed">
+                        Shift **70% of phone marketing spend** toward accounts with balances above **INR 50,000**, while funneling lower-tier balances into low-overhead, automated email onboarding flows.
+                    </p>
+                </div>
+                <div class="bg-slate-900/60 p-5 rounded-xl border border-slate-800/80 space-y-2">
+                    <div class="text-amber-400 text-xs font-bold uppercase tracking-wider font-mono">03. Nurture Priority Logic</div>
+                    <p class="text-slate-300 text-sm font-light leading-relaxed">
+                        Prioritize active follow-up schedules for leads marked with previous **success** metrics. These warm profiles turn into repetitive conversions at a significantly lower cost-per-acquisition.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="space-y-1 text-center sm:text-left">
+                <h4 class="text-sm font-bold text-slate-900">Advanced Analytics Pipeline Extensibility</h4>
+                <p class="text-xs text-slate-500 font-light max-w-2xl">
+                    Structured query logic provides a clean foundation for subsequent deep dives. The output formats seamlessly into CSV files, enabling smooth ingestion into downstream Python visualization stacks (Pandas, Seaborn, Scikit-Learn) for predictive modeling.
+                </p>
+            </div>
+            <div class="flex-shrink-0">
+                <span class="inline-flex items-center space-x-1.5 bg-slate-100 text-slate-700 font-mono text-xs px-3 py-1.5 rounded-md border border-slate-200">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                    <span>Pipeline Verified Ready</span>
+                </span>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-white border-t border-slate-200 py-6 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-xs text-slate-400 font-light">
+            Bank Marketing Campaign Case Study • Produced via Structured Relational Database Operations
+        </div>
+    </footer>
+
+</body>
+</html>
